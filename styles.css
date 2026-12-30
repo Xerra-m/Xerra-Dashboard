@@ -1,0 +1,13 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar {
+    background-color: oklch(92.9% 0.013 255.508);
+    display: flex;
+}
+
+.navbar .nav-links {
+    display: flex;
+}
