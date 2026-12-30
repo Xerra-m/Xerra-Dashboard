@@ -8,22 +8,37 @@
     </head>
     <body>
         <nav class="navbar">
-            <a href="#" class="Logo"> Xerra<span class="highlight">.</span> </a>
+            <a href="#" class="logo"> Xerra<span class="accent">.</span> </a>
             <ul class="nav-links">
                 <li><a href="#">Home</a></li>
-                <li><a href="#courseSchedule">Course Schedule</a></li>
-                <li><a href="#gradesTracker">Grades Tracker</a></li>
-                <li><a href="#budgetManagement">Budget Management</a></li>
+                <li><a href="#schedules">Schedule</a></li>
+                <li><a href="#trackers">Tracker</a></li>
+                <li><a href="#managements">Management</a></li>
             </ul>
         </nav>
         <main>
-            <section id="hero"></section>
+            <section id="hero">
+                <h1>Xerra <span class="accent">Dashboard</span></h1>
+                <p>
+                    A personal dashboard to manage your schedules, track
+                    academic progress, monitor your budget, and keep everything
+                    in one place.
+                </p>
+            </section>
 
-            <section id="courseSchedule"></section>
+            <section id="schedules">
+                <div class="card-schedule"></div>
+            </section>
 
-            <section id="gradesTracker"></section>
+            <section id="trackers"></section>
 
-            <section id="budgetManagement"></section>
+            <section id="managements"></section>
         </main>
+
+        <!-- script -->
+        <script src="https://unpkg.com/lucide@latest"></script>
+        <script>
+            lucide.createIcons();
+        </script>
     </body>
 </html>

@@ -2,7 +2,8 @@
     /* light theme */
     --page-light-version-1: oklch(98.4% 0.003 247.858);
     --page-light-version-2: oklch(96.8% 0.007 247.896);
-    --card-light: oklch(92.9% 0.013 255.508);
+    --card-light-version-1: oklch(96.8% 0.007 247.896);
+    --card-light-version-2: oklch(92.9% 0.013 255.508);
     --card-light-border: oklch(86.9% 0.022 252.894);
     --text-light-heading: oklch(37.2% 0.044 257.287);
     --text-light-paragraph: oklch(37.2% 0.044 257.287);
@@ -16,6 +17,10 @@
     box-sizing: border-box;
 }
 
+.accent {
+    color: var(--accent);
+}
+
 /* navbar */
 .navbar {
     position: sticky;
@@ -25,9 +30,10 @@
     top: 0px;
     z-index: 50;
     padding: 0.75rem 1rem;
-    background-color: var(--card-light);
+    background-color: var(--card-light-version-1);
     border: 1px solid var(--card-light-border);
     width: 100%;
+    box-shadow: 8px 8px 20px 0 rgba(0, 0, 0, 0.1);
 }
 
 .logo {
@@ -35,10 +41,6 @@
     font-weight: 500;
     text-decoration: none;
     color: var(--text-light-heading);
-}
-
-.logo span {
-    color: var(--accent);
 }
 
 .nav-links {
@@ -66,7 +68,49 @@
     transform: translateY(-4px);
 }
 
-@media (width >= 48 rem) {
+/* hero */
+#hero {
+    background-color: var(--page-light-version-1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    padding: 0.75rem 1rem;
+    height: 300px;
+}
+
+#hero h1 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+@media (width >= 48rem) {
+    /* navbar */
     .navbar {
+        padding: 1.5rem 2rem;
+    }
+    .logo {
+        font-size: 3.25rem;
+    }
+    .nav-links {
+        gap: 16px;
+    }
+    .nav-links li a {
+        font-size: 2.5rem;
+    }
+
+    /* hero */
+    #hero {
+        height: 900px;
+        padding: 1.5rem 2rem;
+    }
+    #hero h1 {
+        font-size: 4rem;
+        font-weight: 600;
+        margin-bottom: 2rem;
+    }
+    #hero p {
+        font-size: 2rem;
     }
 }
