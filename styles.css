@@ -1,13 +1,72 @@
+:root {
+    /* light theme */
+    --page-light-version-1: oklch(98.4% 0.003 247.858);
+    --page-light-version-2: oklch(96.8% 0.007 247.896);
+    --card-light: oklch(92.9% 0.013 255.508);
+    --card-light-border: oklch(86.9% 0.022 252.894);
+    --text-light-heading: oklch(37.2% 0.044 257.287);
+    --text-light-paragraph: oklch(37.2% 0.044 257.287);
+
+    --accent: #1c8c57;
+}
+
 * {
-    padding: 0px;
     margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
 }
 
+/* navbar */
 .navbar {
-    background-color: oklch(92.9% 0.013 255.508);
+    position: sticky;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0px;
+    z-index: 50;
+    padding: 0.75rem 1rem;
+    background-color: var(--card-light);
+    border: 1px solid var(--card-light-border);
+    width: 100%;
 }
 
-.navbar .nav-links {
+.logo {
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--text-light-heading);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    list-style: none;
     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.nav-links li a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-light-heading);
+    transition:
+        color 0.4s ease,
+        transform 0.4s ease;
+}
+
+.nav-links li a:hover {
+    color: var(--accent);
+    transform: translateY(-4px);
+}
+
+@media (width >= 48 rem) {
+    .navbar {
+    }
 }
